@@ -1,0 +1,25 @@
+/* خطوط التطبيق المحلية — تعمل بدون إنترنت.
+   حط ملفات woff2 داخل مجلد fonts/ بنفس الأسماء الموضحة تحت.
+   لو الملف مش موجود، المتصفح بيستخدم الخط من الإنترنت أو خط النظام. */
+
+@font-face{font-family:'Readex Pro';font-style:normal;font-weight:100 900;font-display:swap;src:local('Readex Pro'),url('fonts/ReadexPro.woff2') format('woff2')}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:100 900;font-display:swap;src:local('Cairo'),url('fonts/Cairo.woff2') format('woff2')}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:100 900;font-display:swap;src:local('Tajawal'),url('fonts/Tajawal.woff2') format('woff2')}
+@font-face{font-family:'Almarai';font-style:normal;font-weight:100 900;font-display:swap;src:local('Almarai'),url('fonts/Almarai.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:100 900;font-display:swap;src:local('IBM Plex Sans Arabic'),url('fonts/IBMPlexSansArabic.woff2') format('woff2')}
+@font-face{font-family:'Noto Sans Arabic';font-style:normal;font-weight:100 900;font-display:swap;src:local('Noto Sans Arabic'),url('fonts/NotoSansArabic.woff2') format('woff2')}
+@font-face{font-family:'Noto Kufi Arabic';font-style:normal;font-weight:100 900;font-display:swap;src:local('Noto Kufi Arabic'),url('fonts/NotoKufiArabic.woff2') format('woff2')}
+@font-face{font-family:'Noto Naskh Arabic';font-style:normal;font-weight:100 900;font-display:swap;src:local('Noto Naskh Arabic'),url('fonts/NotoNaskhArabic.woff2') format('woff2')}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:100 900;font-display:swap;src:local('Amiri'),url('fonts/Amiri.woff2') format('woff2')}
+@font-face{font-family:'Changa';font-style:normal;font-weight:100 900;font-display:swap;src:local('Changa'),url('fonts/Changa.woff2') format('woff2')}
+@font-face{font-family:'El Messiri';font-style:normal;font-weight:100 900;font-display:swap;src:local('El Messiri'),url('fonts/ElMessiri.woff2') format('woff2')}
+@font-face{font-family:'Mada';font-style:normal;font-weight:100 900;font-display:swap;src:local('Mada'),url('fonts/Mada.woff2') format('woff2')}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:100 900;font-display:swap;src:local('Rubik'),url('fonts/Rubik.woff2') format('woff2')}
+@font-face{font-family:'Reem Kufi';font-style:normal;font-weight:100 900;font-display:swap;src:local('Reem Kufi'),url('fonts/ReemKufi.woff2') format('woff2')}
+@font-face{font-family:'Lemonada';font-style:normal;font-weight:100 900;font-display:swap;src:local('Lemonada'),url('fonts/Lemonada.woff2') format('woff2')}
+@font-face{font-family:'Harmattan';font-style:normal;font-weight:100 900;font-display:swap;src:local('Harmattan'),url('fonts/Harmattan.woff2') format('woff2')}
+@font-face{font-family:'Markazi Text';font-style:normal;font-weight:100 900;font-display:swap;src:local('Markazi Text'),url('fonts/MarkaziText.woff2') format('woff2')}
+@font-face{font-family:'Scheherazade New';font-style:normal;font-weight:100 900;font-display:swap;src:local('Scheherazade New'),url('fonts/ScheherazadeNew.woff2') format('woff2')}
+@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:100 900;font-display:swap;src:local('Vazirmatn'),url('fonts/Vazirmatn.woff2') format('woff2')}
+@font-face{font-family:'Aref Ruqaa';font-style:normal;font-weight:100 900;font-display:swap;src:local('Aref Ruqaa'),url('fonts/ArefRuqaa.woff2') format('woff2')}
+@font-face{font-family:'Lalezar';font-style:normal;font-weight:100 900;font-display:swap;src:local('Lalezar'),url('fonts/Lalezar.woff2') format('woff2')}

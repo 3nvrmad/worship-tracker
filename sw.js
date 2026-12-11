@@ -1,0 +1,5 @@
+var V='ibadat-v1',F=['index.html','fonts.css','manifest.webmanifest','icon-192.png','icon-512.png'];
+self.addEventListener('install',function(e){e.waitUntil(caches.open(V).then(function(c){return Promise.all(F.map(function(u){return c.add(u).catch(function(){})}))}).then(function(){return self.skipWaiting()}))});
+self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x!==V}).map(function(x){return caches.delete(x)}))}).then(function(){return self.clients.claim()}))});
+self.addEventListener('fetch',function(e){if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).then(function(r){if(r&&r.ok&&(r.type==='basic'||/fonts\.(googleapis|gstatic)\.com/.test(e.request.url))){var k=r.clone();caches.open(V).then(function(c){c.put(e.request,k)})}return r}).catch(function(){return caches.match(e.request).then(function(m){return m||caches.match('index.html')})}))});
+self.addEventListener('notificationclick',function(e){e.notification.close();e.waitUntil(self.clients.matchAll({type:'window'}).then(function(l){return l.length?l[0].focus():self.clients.openWindow('index.html')}))});
